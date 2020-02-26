@@ -1,0 +1,1 @@
+The left panel of the LavaRuins interface is dedicated to gene highlighting and filtering based on numerical and categorical criteria. 
